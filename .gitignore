@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.env
+.venv/
+venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Logs
+*.log
+logs/
+
+# Data
+data/
+cache/
+*.parquet
+*.csv
+!data/README.md
+
+# Git 子仓库（符号链接目标仓库）
+workspace/hello-agent/.git/
+workspace/polymarket-macro-monitor/.git/
+workspace/vscode-git-diff/.git/
+trae_projects/asr/.git/
+trae_projects/deep-search/.git/
+trae_projects/kag-coder/.git/
+trae_projects/skills-trae/.git/
+trae_projects/tech-analysis/.git/
